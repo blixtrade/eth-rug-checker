@@ -1,0 +1,49 @@
+{
+  "name": "eth-rug-checker",
+  "version": "1.0.0",
+  "description": "Rug pull and honeypot scanner for Ethereum Mainnet (ERC-20) and Uniswap tokens: buy/sell tax simulation, mint, proxy, blacklist, LP lock & 0-100 risk score.",
+  "type": "module",
+  "bin": {
+    "eth-rug-checker": "bin/eth-rug-check.js",
+    "eth-rug-check": "bin/eth-rug-check.js"
+  },
+  "scripts": {
+    "start": "node bin/eth-rug-check.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "ethereum",
+    "eth",
+    "erc20",
+    "uniswap",
+    "rug-checker",
+    "honeypot",
+    "memecoin",
+    "token-scanner",
+    "defi"
+  ],
+  "homepage": "https://blixvip.com/rug-pull-scanner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/eth-rug-checker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/blixtrade/eth-rug-checker/issues"
+  },
+  "license": "MIT",
+  "files": [
+    "bin",
+    "lib",
+    "index.js",
+    "index.d.ts"
+  ],
+  "main": "./index.js",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
+  "types": "./index.d.ts"
+}

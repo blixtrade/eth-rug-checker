@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="290" viewBox="0 0 820 290">
+  <rect width="820" height="290" rx="12" fill="#0d1117" stroke="#262c36" stroke-width="1"/>
+  <rect width="820" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="820" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="410" y="23" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="600">eth-rug-checker — Ethereum Mainnet (ERC-20)</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+    <text x="24" y="66" fill="#58a6ff">$ <tspan fill="#f0f6fc">eth-rug-check 0x6982508145454Ce325dDbE47a25d4ec3d2311933</tspan></text>
+  <text x="24" y="92" fill="#f0f6fc" font-weight="700">Pepe (PEPE)  0x69825081...1933  [Ethereum]</text>
+  <text x="24" y="113" fill="#8b949e" font-weight="400">GoPlus + Honeypot.is + DexScreener + Ethereum RPC</text>
+  <text x="24" y="134" fill="#e5e7eb" font-weight="400"></text>
+  <text x="24" y="155" fill="#3fb950" font-weight="700">Risk score 0/100  LOW RISK</text>
+  <text x="24" y="176" fill="#3fb950" font-weight="400">  ✔ Not flagged as a honeypot — 0.0% buy / 0.0% sell tax</text>
+  <text x="24" y="197" fill="#3fb950" font-weight="400">  ✔ Verified open-source contract — ownership renounced</text>
+  <text x="24" y="218" fill="#3fb950" font-weight="400">  ✔ Deep Uniswap liquidity — LP burned</text>
+  </g>
+</svg>
