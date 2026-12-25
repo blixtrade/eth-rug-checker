@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Ethereum (ERC-20) Rug Checker MCP Server"
+message: "If you use this software in research, trading bots, or AI agents, please cite it using this metadata."
+type: software
+authors:
+  - name: "Blix Trade"
+    website: "https://blixtrade.github.io"
+repository-code: "https://github.com/blixtrade/eth-rug-checker"
+url: "https://blixtrade.github.io/eth-rug-checker/"
+license: MIT
+version: "1.1.0"
+keywords:
+  - ethereum
+  - erc20
+  - uniswap
+  - rug-checker
+  - honeypot
+  - mcp

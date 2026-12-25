@@ -1,0 +1,32 @@
+# Ethereum (ERC-20) Rug Checker MCP Server
+
+> Zero-API-key Ethereum Mainnet (ERC-20) & Uniswap rug pull, tax & honeypot scanner + MCP server.
+
+- Repository: https://github.com/blixtrade/eth-rug-checker
+- Landing Page: https://blixtrade.github.io/eth-rug-checker/
+- Ecosystem Hub (45+ tools): https://blixtrade.github.io
+- Organization: https://github.com/blixtrade
+- License: MIT (Zero runtime dependencies, zero API keys required)
+
+## Quick Run (CLI)
+
+```bash
+npx -y github:blixtrade/eth-rug-checker --help
+```
+
+## Claude Desktop / Cursor / Windsurf MCP Config
+
+```json
+{
+  "mcpServers": {
+    "eth-rug-checker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:blixtrade/eth-rug-checker",
+        "--mcp"
+      ]
+    }
+  }
+}
+```
