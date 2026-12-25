@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070912"/>
+      <stop offset="55%" stop-color="#0d1224"/>
+      <stop offset="100%" stop-color="#090e1c"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#627eea" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#627eea" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="iconGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#627eea"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="338" rx="19" fill="none" stroke="#24304d" stroke-width="1.5"/>
+
+  <!-- Brand Icon Badge -->
+  <rect x="52" y="48" width="68" height="68" rx="16" fill="#0f172a" stroke="url(#iconGrad)" stroke-width="2"/>
+  <g transform="translate(62, 58)">
+    <polygon points="24,5 12,24.5 24,31.5 36,24.5" fill="#627eea" fill-opacity="0.28" stroke="#627eea" stroke-width="2" stroke-linejoin="round"/>
+    <polygon points="24,35 12,27.5 24,43 36,27.5" fill="#a5b4fc" fill-opacity="0.35" stroke="#a5b4fc" stroke-width="2" stroke-linejoin="round"/></g>
+
+  <!-- Kicker & Title -->
+  <text x="138" y="72" fill="#a5b4fc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="800" letter-spacing="1.6">BLIX TRADE · ETHEREUM MAINNET (1)</text>
+  <text x="138" y="109" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Ethereum Rug Checker</text>
+
+  <!-- Subtitle -->
+  <text x="52" y="168" fill="#cbd5e1" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="400">ERC-20 &amp; Uniswap honeypot simulator, UNCX/TeamFinance</text>
+  <text x="52" y="196" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="18" font-weight="400">LP lock, proxy &amp; MCP server.</text>
+
+  <!-- Accent Divider -->
+  <rect x="52" y="224" width="120" height="3.5" rx="2" fill="url(#iconGrad)"/>
+
+  <!-- Pills -->
+  <rect x="52" y="254" width="82" height="30" rx="15" fill="#121a30" stroke="#627eea" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="93" y="273" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">ERC-20</text><rect x="144" y="254" width="127.39999999999999" height="30" rx="15" fill="#121a30" stroke="#627eea" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="207.7" y="273" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">Uniswap V2/V3</text><rect x="281.4" y="254" width="143" height="30" rx="15" fill="#121a30" stroke="#627eea" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="352.9" y="273" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">EIP-1967 / UUPS</text><rect x="434.4" y="254" width="96.2" height="30" rx="15" fill="#121a30" stroke="#627eea" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="482.5" y="273" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">MCP Ready</text>
+
+  <!-- Right Widget -->
+  
+      <rect x="765" y="48" width="388" height="244" rx="16" fill="#0d1324" fill-opacity="0.88" stroke="#26314d" stroke-width="1.2"/>
+      <text x="790" y="78" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">ETHEREUM AUDIT</text>
+      <circle cx="852" cy="166" r="46" fill="none" stroke="#1e293b" stroke-width="10"/>
+      <circle cx="852" cy="166" r="46" fill="none" stroke="#14f195" stroke-width="10" stroke-linecap="round" stroke-dasharray="289.0" stroke-dashoffset="260.1" transform="rotate(-90 852 166)"/>
+      <text x="852" y="164" text-anchor="middle" dominant-baseline="central" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="30" font-weight="800">10</text>
+      <text x="852" y="189" text-anchor="middle" fill="#14f195" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="800" letter-spacing="0.8">LOW RISK</text>
+      <rect x="922" y="100" width="212" height="26" rx="7" fill="#131c33" stroke="#223052" stroke-width="1"/>
+          <circle cx="937" cy="113" r="4.5" fill="#14f195"/>
+          <text x="950" y="117" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">Uniswap round-trip sell OK</text><rect x="922" y="134" width="212" height="26" rx="7" fill="#131c33" stroke="#223052" stroke-width="1"/>
+          <circle cx="937" cy="147" r="4.5" fill="#14f195"/>
+          <text x="950" y="151" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">UNCX / TeamFinance locked</text><rect x="922" y="168" width="212" height="26" rx="7" fill="#131c33" stroke="#223052" stroke-width="1"/>
+          <circle cx="937" cy="181" r="4.5" fill="#14f195"/>
+          <text x="950" y="185" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">Renounced ownership</text><rect x="922" y="202" width="212" height="26" rx="7" fill="#131c33" stroke="#223052" stroke-width="1"/>
+          <circle cx="937" cy="215" r="4.5" fill="#14f195"/>
+          <text x="950" y="219" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12.5" font-weight="600">Zero gas-griefing anomaly</text>
+      <text x="790" y="268" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5">Chain ID 1 · Multi-RPC Ethereum Failover</text>
+</svg>
