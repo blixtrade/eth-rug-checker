@@ -157,3 +157,16 @@ test("--batch-file rejects missing path argument and unreadable file", async () 
   await assert.rejects(captureRun(["--batch-file"]), /requires a <path>/);
   await assert.rejects(captureRun(["--batch-file", join(tmpdir(), "eth-rug-check-missing.txt")]), /Could not read batch file/);
 });
+
+test("--concurrency and --fail-on reject missing, empty, NaN and out-of-range values before gathering (#8)", async () => {
+  let gathered = 0;
+  const gatherData = async (address) => { gathered++; return fakeGather(address); };
+  const attempt = (argv) => run(argv, { gatherData, log: () => {}, exit: (code) => { throw new Error(`unexpected exit ${code}`); }, setExitCode: () => {} });
+  for (const argv of [
+    [ADDR_A, "--concurrency"], [ADDR_A, "--concurrency="], [ADDR_A, "--concurrency", "abc"],
+    [ADDR_A, "--concurrency", "0"], [ADDR_A, "--concurrency", "11"], [ADDR_A, "--concurrency", "2.5"],
+    [ADDR_A, "--fail-on"], [ADDR_A, "--fail-on="], [ADDR_A, "--fail-on", "abc"],
+    [ADDR_A, "--fail-on", "-1"], [ADDR_A, "--fail-on", "101"],
+  ]) await assert.rejects(attempt(argv), /Invalid --(concurrency|fail-on) value/);
+  assert.equal(gathered, 0);
+});
