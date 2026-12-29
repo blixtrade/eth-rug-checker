@@ -127,11 +127,11 @@ export async function run(argv, {
   if (!addresses.length) { log(HELP); exit(1); return []; }
 
   const failOn = args["fail-on"] !== undefined ? Number(args["fail-on"]) : 60;
-  if (!Number.isFinite(failOn) || failOn < 0 || failOn > 100) {
+  if (typeof args["fail-on"] === "boolean" || (typeof args["fail-on"] === "string" && !args["fail-on"].trim()) || !Number.isFinite(failOn) || failOn < 0 || failOn > 100) {
     throw new Error(`Invalid --fail-on value "${args["fail-on"]}". Expected a number from 0 to 100.`);
   }
   const concurrency = args.concurrency !== undefined ? Number(args.concurrency) : 3;
-  if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 10) {
+  if (typeof args.concurrency === "boolean" || (typeof args.concurrency === "string" && !args.concurrency.trim()) || !Number.isInteger(concurrency) || concurrency < 1 || concurrency > 10) {
     throw new Error(`Invalid --concurrency value "${args.concurrency}". Expected integer 1-10.`);
   }
   for (const addr of addresses) {
