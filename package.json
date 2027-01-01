@@ -1,6 +1,6 @@
 {
   "name": "eth-rug-checker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Rug pull and honeypot scanner for Ethereum Mainnet (ERC-20) and Uniswap tokens: buy/sell tax simulation, mint, proxy, blacklist, LP lock & 0-100 risk score.",
   "type": "module",
   "bin": {
